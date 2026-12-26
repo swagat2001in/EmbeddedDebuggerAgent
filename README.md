@@ -306,6 +306,9 @@ The results should match the table in 1.7, and `gdb_command` should ask for your
 | Path | Purpose |
 |---|---|
 | `firmware/hello_rtt/` | Test program for the bench |
+| `firmware/BlinkLED/Blink/` | Arduino's [Blink example](https://docs.arduino.cc/built-in-examples/basics/Blink/), one second on and one second off |
+| `firmware/BlinkLED/blink_c/` | Blink in C without the Arduino libraries, from [bare-metal-sam3x](https://github.com/bobc/bare-metal-sam3x) (MIT), changed to turn off the watchdog |
+| `firmware/Heartbeat-LED/` | Heartbeat blink, using [Arduino-Heartbeat-LED](https://github.com/ThomasGravekamp/Arduino-Heartbeat-LED) (MIT) |
 | `svd/ATSAM3X8E.svd` | Register map for the chip, from [cmsis-svd-data](https://github.com/cmsis-svd/cmsis-svd-data/tree/main/data/Atmel) |
 | `.claude/settings.json` | Approval rules for the agent |
 | `build/` | Generated files, not kept in git |
