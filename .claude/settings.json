@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__jlink__flash",
+      "mcp__jlink__erase",
+      "mcp__jlink__write_memory",
+      "mcp__jlink__gdb_load",
+      "mcp__jlink__gdb_command",
+      "mcp__jlink__probe_command",
+      "Bash(JLinkExe *)",
+      "Bash(JLinkGDBServerCLExe *)",
+      "Bash(gdb-multiarch *)"
+    ]
+  }
+}
